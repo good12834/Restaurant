@@ -1,0 +1,240 @@
+body {
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+  text-shadow: 1px 1px;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+
+
+
+.carousel-item {
+  height: 700px;
+}
+
+.carousel-item img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.card {
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* New styles for menu */
+.nav-tabs {
+  margin-bottom: 20px;
+}
+
+.nav-tabs .nav-link {
+  color: #333;
+}
+
+.nav-tabs .nav-link.active {
+  background-color: #007bff;
+  color: white;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  text-align: center;
+}
+
+/* Footer Container */
+.sticky-footer {
+  position: relative;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: black;
+  /* Dark background */
+  color: #ffffff;
+  /* White text */
+  padding: 2rem 0;
+}
+
+/* Social Icons */
+.social-icons a {
+  color: #ffffff;
+  /* White icons */
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ffc107;
+  /* Yellow on hover */
+}
+
+/* Newsletter Form */
+.newsletter-form .form-control {
+  border-radius: 0;
+}
+
+.newsletter-form .btn-primary {
+  background-color: #ffc107;
+  /* Yellow button */
+  border: none;
+  border-radius: 0;
+  color: #343a40;
+  /* Dark text */
+  transition: background-color 0.3s ease;
+}
+
+.newsletter-form .btn-primary:hover {
+  background-color: #e0a800;
+  /* Darker yellow on hover */
+}
+
+/* Testimonials */
+.testimonials blockquote {
+  border-left: 4px solid #ffc107;
+  /* Yellow accent */
+  padding-left: 1rem;
+  font-style: italic;
+}
+
+.testimonials .blockquote-footer {
+  color: #ffc107;
+  /* Yellow text */
+}
+
+/* Popular Dishes */
+.popular-dishes a {
+  color: #ffffff;
+  /* White text */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.popular-dishes a:hover {
+  color: #ffc107;
+  /* Yellow on hover */
+}
+
+/* Awards & Certifications */
+.awards img {
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}
+
+.awards img:hover {
+  filter: grayscale(0%);
+}
+
+/* Live Chat Button */
+.live-chat-btn {
+  background-color: #28a745;
+  /* Green button */
+  border: none;
+  border-radius: 0;
+  transition: background-color 0.3s ease;
+}
+
+.live-chat-btn:hover {
+  background-color: #218838;
+  /* Darker green on hover */
+}
+
+/* Language Selector */
+.language-selector .form-select {
+  border-radius: 0;
+  background-color: #ffffff;
+  /* White background */
+  color: #343a40;
+  /* Dark text */
+}
+
+/* Instagram Feed */
+.instagram-feed iframe {
+  border: none;
+  border-radius: 8px;
+}
+
+/* Accessibility Options */
+.accessibility-options .btn-secondary {
+  background-color: #6c757d;
+  /* Gray button */
+  border: none;
+  border-radius: 0;
+  transition: background-color 0.3s ease;
+}
+
+.accessibility-options .btn-secondary:hover {
+  background-color: #5a6268;
+  /* Darker gray on hover */
+}
+
+/* Upcoming Events */
+.upcoming-events li {
+  margin-bottom: 0.5rem;
+}
+
+/* Contact Form */
+.contact-form .form-control {
+  border-radius: 0;
+
+}
+
+.contact-form .btn-primary {
+  background-color: #ffc107;
+  /* Yellow button */
+  border: none;
+  border-radius: 0;
+  color: #343a40;
+  /* Dark text */
+  transition: background-color 0.3s ease;
+}
+
+.contact-form .btn-primary:hover {
+  background-color: #e0a800;
+  /* Darker yellow on hover */
+}
+
+/* Partner Logos */
+.partner-logos img {
+  transition: transform 0.3s ease;
+}
+
+.partner-logos img:hover {
+  transform: scale(1.1);
+  /* Slightly enlarge on hover */
+}
+
+/* Back-to-Top Button*/
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1001;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffc107;
+  /* Yellow button */
+  border: none;
+  color: #343a40;
+  /* Dark text */
+  transition: background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+  background-color: #e0a800;
+  /* Darker yellow on hover */
+}
